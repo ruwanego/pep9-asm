@@ -1,0 +1,13 @@
+[package]
+name = "pep9-asm"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "A deterministic two-pass assembler for the Pep/9 architecture"
+repository = "https://github.com/ruwanego/pep9-asm"
+
+[[bin]]
+name = "pepasm"
+path = "src/main.rs"
+
+[dependencies]

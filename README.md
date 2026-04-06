@@ -150,12 +150,4 @@ Phase 1 — Core assembler
 
 ## License
 
-This project is licensed under either:
-
-* MIT License
-* Apache License 2.0
-
-at your option.
-
-```
-```
+This project is licensed under MIT License
